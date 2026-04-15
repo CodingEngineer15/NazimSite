@@ -1,0 +1,16 @@
+blinker @ file:///home/conda/feedstock_root/build_artifacts/blinker_1731096409132/work
+certifi==2026.2.25
+charset-normalizer==3.4.6
+click @ file:///home/conda/feedstock_root/build_artifacts/click_1733221831880/work
+Flask @ file:///home/conda/feedstock_root/build_artifacts/flask_1712667726126/work
+idna==3.11
+importlib_metadata @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_importlib-metadata_1747934053/work
+itsdangerous @ file:///home/conda/feedstock_root/build_artifacts/itsdangerous_1648147185463/work
+Jinja2 @ file:///home/conda/feedstock_root/build_artifacts/jinja2_1733217336947/work
+MarkupSafe @ file:///home/conda/feedstock_root/build_artifacts/markupsafe_1759055168201/work
+numpy @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_numpy_1763351006/work/dist/numpy-2.3.5-cp311-cp311-linux_x86_64.whl#sha256=321966b39af6fd2451eac0fb457d64b1c9253896a6d48f621f8b24194d97e91a
+rapidfuzz @ file:///home/conda/feedstock_root/build_artifacts/rapidfuzz_1711324298484/work
+requests==2.33.0
+urllib3==2.6.3
+Werkzeug @ file:///home/conda/feedstock_root/build_artifacts/werkzeug_1715000201436/work
+zipp @ file:///home/conda/feedstock_root/build_artifacts/zipp_1749421620841/work
