@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>{{ post.title }}</h1>
+<small>{{ post.date }}</small>
+<div>{{ post.content|safe }}</div>
+
+<hr>
+
+<div>
+  {% if prev_post %}
+    <a href="/post/{{ prev_post.slug }}">&laquo; {{ prev_post.title }}</a>
+  {% endif %}
+
+  {% if next_post %}
+    <span style="float:right;">
+      <a href="/post/{{ next_post.slug }}">{{ next_post.title }} &raquo;</a>
+    </span>
+  {% endif %}
+</div>
+
+{% endblock %}
+

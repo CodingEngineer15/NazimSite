@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title or "Blog Archive" }}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <a href="/">Home</a>
+
+<form method="get" action="/search">
+  <input type="text" name="q" value="{{ query }}" placeholder="Search...">
+
+  <select name="mode">
+    <option value="basic" {% if mode == "basic" %}selected{% endif %}>
+      Title and Tags
+    </option>
+    <option value="advanced" {% if mode == "advanced" %}selected{% endif %}>
+      Full Content (Advanced)
+    </option>
+  </select>
+
+  <button type="submit">Search</button>
+</form>
+</header>
+
+<hr>
+
+{% block content %}{% endblock %}
+
+</body>
+</html>
+

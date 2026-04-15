@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3>Results for "{{ query }}"</h3>
+
+{% if not results %}
+<p>No results found.</p>
+{% else %}
+<ul>
+  {% for r in results %}
+    <li>
+      <a href="/post/{{ r.slug }}">{{ r.title }}</a>
+      <small>{{ r.date }} (score: {{ r.score }})</small>
+    </li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% endblock %}
