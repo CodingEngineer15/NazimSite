@@ -1,16 +1,19 @@
-blinker @ file:///home/conda/feedstock_root/build_artifacts/blinker_1731096409132/work
+blinker==1.9.0
 certifi==2026.2.25
 charset-normalizer==3.4.6
-click @ file:///home/conda/feedstock_root/build_artifacts/click_1733221831880/work
-Flask @ file:///home/conda/feedstock_root/build_artifacts/flask_1712667726126/work
+click==8.1.7
+Flask==3.0.3
 idna==3.11
-importlib_metadata @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_importlib-metadata_1747934053/work
-itsdangerous @ file:///home/conda/feedstock_root/build_artifacts/itsdangerous_1648147185463/work
-Jinja2 @ file:///home/conda/feedstock_root/build_artifacts/jinja2_1733217336947/work
-MarkupSafe @ file:///home/conda/feedstock_root/build_artifacts/markupsafe_1759055168201/work
-numpy @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_numpy_1763351006/work/dist/numpy-2.3.5-cp311-cp311-linux_x86_64.whl#sha256=321966b39af6fd2451eac0fb457d64b1c9253896a6d48f621f8b24194d97e91a
-rapidfuzz @ file:///home/conda/feedstock_root/build_artifacts/rapidfuzz_1711324298484/work
+importlib_metadata==8.7.0
+itsdangerous==2.1.2
+Jinja2==3.1.4
+MarkupSafe==3.0.3
+numpy==2.3.5
+pip==25.3
+rapidfuzz==3.7.0
 requests==2.33.0
+setuptools==80.9.0
 urllib3==2.6.3
-Werkzeug @ file:///home/conda/feedstock_root/build_artifacts/werkzeug_1715000201436/work
-zipp @ file:///home/conda/feedstock_root/build_artifacts/zipp_1749421620841/work
+Werkzeug==3.0.3
+wheel==0.45.1
+zipp==3.23.0
