@@ -1,23 +1,86 @@
 {% extends 'base.html' %}
 {% block content %}
 
-<h1>{{ post.title }}</h1>
-<small>{{ post.date }}</small>
-<div>{{ post.content|safe }}</div>
+<style>
+  .post-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+    line-height: 1.6;
+  }
 
-<hr>
+  .post-title {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
 
-<div>
-  {% if prev_post %}
-    <a href="/post/{{ prev_post.slug }}">&laquo; {{ prev_post.title }}</a>
-  {% endif %}
+  .post-date {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 1.5rem;
+    display: block;
+  }
 
-  {% if next_post %}
-    <span style="float:right;">
+  .post-content img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .post-nav {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2rem;
+  }
+
+  .post-nav a {
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    background: #f2f2f2;
+    border-radius: 6px;
+    font-size: 0.9rem;
+  }
+
+  .post-nav a:hover {
+    background: #e0e0e0;
+  }
+
+  @media (max-width: 600px) {
+    .post-title {
+      font-size: 1.5rem;
+    }
+
+    .post-nav {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .post-nav a {
+      text-align: center;
+    }
+  }
+</style>
+
+<div class="post-container">
+  <h1 class="post-title">{{ post.title }}</h1>
+  <small class="post-date">{{ post.date }}</small>
+
+  <div class="post-content">
+    {{ post.content|safe }}
+  </div>
+
+  <hr>
+
+  <div class="post-nav">
+    {% if prev_post %}
+      <a href="/post/{{ prev_post.slug }}">&laquo; {{ prev_post.title }}</a>
+    {% endif %}
+
+    {% if next_post %}
       <a href="/post/{{ next_post.slug }}">{{ next_post.title }} &raquo;</a>
-    </span>
-  {% endif %}
+    {% endif %}
+  </div>
 </div>
 
 {% endblock %}
-
